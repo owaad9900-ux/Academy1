@@ -1,0 +1,6 @@
+{
+  "name": "Nokhba Tutoring Platform",
+  "description": "منصة نخبة للدروس الخصوصية - An elite, highly responsive, and feature-rich Arabic-English tutoring platform with a interactive whiteboard, live stream, session scheduler, automatic homework grading, progress charts, and responsive dark mode.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

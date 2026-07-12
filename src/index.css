@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;750;900&family=Inter:wght@300;400;550;700;900&family=Space+Grotesk:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #050505;
+    color: #ffffff;
+  }
+}
+
+/* Elegant Dark Custom Theme Utilities */
+.bg-elegant-dark {
+  background-color: #050505 !important;
+}
+
+.text-elegant-gradient {
+  background-image: linear-gradient(to right, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-elegant-gradient {
+  background-image: linear-gradient(to right, #06b6d4, #2563eb);
+}
+
+.bg-elegant-gradient-hover {
+  background-image: linear-gradient(to right, #22d3ee, #3b82f6);
+}
+
+.border-elegant-glow {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes waveHand {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(15deg); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.text-wave {
+  display: inline-block;
+  animation: waveHand 1.8s ease-in-out infinite;
+  transform-origin: 70% 70%;
+}
+
+
